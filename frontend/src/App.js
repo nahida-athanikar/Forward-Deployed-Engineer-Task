@@ -33,6 +33,8 @@ function App() {
         graphData={graph}
         width={window.innerWidth}
         height={window.innerHeight}
+        nodeAutoColorBy="label"
+        linkDirectionalParticles={2}
       />
 
       <input
